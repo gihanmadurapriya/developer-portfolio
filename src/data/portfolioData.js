@@ -140,7 +140,7 @@ funFacts: [
       gpa: "3.40 / 4.00",
       honors: "Shortlisted as a Top Academic Performer (First 2 Semesters)",
       description:
-        "Rigorous coursework covering modern distributed systems, algorithm complexity, software engineering principles, and machine learning foundations. Served as Head Teaching Assistant for 300+ students in Data Structures.",
+        "Rigorous coursework covering modern distributed systems, algorithm complexity, software engineering principles, and machine learning foundations.";
       coursework: [
         "Distributed Systems & Cloud Computing",
         "Data Structures & Efficient Algorithms",
