@@ -150,10 +150,10 @@ funFacts: [
         "Computer Security & Cryptography"
       ],
       highlights: [
-        "Selected as Outstanding Senior Thesis Presenter in Computer Science",
-        "Elected Officer in Tau Beta Pi Engineering Honor Society",
-        "Authored Capstone Project: 'Adaptive Distributed Cache Invalidation Protocols'"
-      ]
+      "Successfully completed and presented a group project involving the development of a full-stack restaurant website",
+      "Currently registering for the Industrial Training course as part of the Software Engineering degree programme",
+      "Studying Financial Accounting for Engineers to strengthen financial and business management knowledge"
+    ]
     },
   {
   id: "edu-2",
@@ -190,8 +190,8 @@ funFacts: [
   featured: true,
   tags: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Vanilla JS"],
   metrics: "Role-based appointment management with separate nurse and patient dashboards",
-  demoUrl: "",
-  githubUrl: "https://github.com/gihanmadurapriya/MediDent-public-hospital-dental-appointment-system",
+  demoUrl: "https://my-site-medident.rf.gd/",
+  githubUrl: "https://github.com/gihanmadurapriya/medident-portal",
   caseStudy: {
     problem:
       "Public hospital dental clinics need an organized appointment scheduling process. Allowing patients to independently select appointment dates can create scheduling conflicts and make it difficult for clinic staff to manage available slots.",
@@ -245,7 +245,7 @@ funFacts: [
   tags: ["React", "JavaScript", "TMDB API", "CSS3", "REST API", "Vite"],
   metrics: "Movie discovery application powered by real-time TMDB API data",
   demoUrl: "https://movie-discovery-react-app.vercel.app/",
-  githubUrl: "https://github.com/gihanmadurapriya/react-movie-app",
+  githubUrl: "https://github.com/gihanmadurapriya/reelnest-web",
   caseStudy: {
     problem:
       "Finding movies across different genres and keeping track of interesting titles can be difficult without a centralized movie discovery platform.",
@@ -263,6 +263,36 @@ funFacts: [
     ]
   }
 }, 
+
+{
+  id: "proj-4",
+  title: "Savora – Food Recipe Discovery & Sharing Platform",
+  category: "Full-Stack",
+  shortDesc:
+    "A full-stack food recipe website that allows users to discover, explore, and share recipes with detailed ingredients, cooking instructions, preparation times, and food images.",
+  image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&auto=format&fit=crop&q=80",
+  featured: false,
+  tags: ["React", "Node.js", "Express.js", "MongoDB", "JavaScript", "REST API", "CSS"],
+  metrics: "Full-stack recipe platform with recipe management and database integration",
+  demoUrl: "",
+  githubUrl: "https://github.com/gihanmadurapriya/full-stack-restaurant-website",
+  caseStudy: {
+    problem:
+      "Finding and organizing cooking recipes can be challenging when recipe information is scattered across different platforms. Users need a simple way to explore recipes and access ingredients and preparation instructions.",
+    solution:
+      "Developed Savora, a full-stack recipe platform that enables users to discover food recipes, explore recipe details, and share their own recipes through an interactive web interface.",
+    architecture:
+      "React frontend + Node.js and Express.js backend + MongoDB database + REST API communication.",
+    keyResults: [
+      "Implemented recipe creation and management functionality",
+      "Enabled users to browse and explore available recipes",
+      "Integrated recipe information including ingredients and cooking instructions",
+      "Implemented backend API endpoints for recipe operations",
+      "Connected the frontend with the backend for dynamic data management",
+      "Designed a responsive interface for an improved browsing experience"
+    ]
+  }
+},
    /*  {
       id: "proj-4",
       title: "HyperPay – Global Multi-Currency Checkout & Merchant Engine",
