@@ -275,7 +275,7 @@ funFacts: [
   tags: ["React", "Node.js", "Express.js", "MongoDB", "JavaScript", "REST API", "CSS"],
   metrics: "Full-stack recipe platform with recipe management and database integration",
   demoUrl: "",
-  githubUrl: "https://github.com/gihanmadurapriya/full-stack-restaurant-website",
+  githubUrl: "https://github.com/gihanmadurapriya/savora-recipe-app",
   caseStudy: {
     problem:
       "Finding and organizing cooking recipes can be challenging when recipe information is scattered across different platforms. Users need a simple way to explore recipes and access ingredients and preparation instructions.",
