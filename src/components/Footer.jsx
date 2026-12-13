@@ -178,22 +178,22 @@ export const Footer = () => {
               </li>
               <li>
                 <a href="#projects" className="hover:text-indigo-400 transition-colors block">
-                  <span className="text-white font-medium">ReelNes</span>
+                  <span className="text-white font-medium">ReelNest</span>
                   <span className="block text-[11px] text-slate-500">Movie discovery app</span>
                 </a>
               </li>
               <li>
                 <a href="#projects" className="hover:text-indigo-400 transition-colors block">
-                  { <span className="text-white font-medium">Savora</span>
-                  <span className="block text-[11px] text-slate-500">Recipe discovery app</span> }
+                   <span className="text-white font-medium">Savora</span>
+                  <span className="block text-[11px] text-slate-500">Recipe discovery app</span> 
                 </a>
               </li>
-     /*         <li>
-               /* <a href="#projects" className="hover:text-indigo-400 transition-colors block"> */
+              <li>
+                <a href="#projects" className="hover:text-indigo-400 transition-colors block">
                   {/* <span className="text-white font-medium">HyperPay</span>
                   <span className="block text-[11px] text-slate-500">Global merchant checkout</span> */}
                 </a>
-              </li> */
+              </li>
             </ul>
           </div>
 
