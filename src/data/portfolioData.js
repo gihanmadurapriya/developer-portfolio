@@ -137,8 +137,8 @@ funFacts: [
       degree: "Bachelor of Software Engineering Honours",
       location: "Nugegoda, SL",
       period: "2022 – 2026",
-      gpa: "3.40 / 4.00",
-      honors: "Shortlisted as a Top Academic Performer (First 2 Semesters)",
+      gpa: " calculate soon / 4.00",
+      honors: "Shortlisted as a Top Candidate for First 2 Semesters",
       description:
         "Rigorous coursework covering modern distributed systems, algorithm complexity, software engineering principles, and machine learning foundations.",
       coursework: [
@@ -206,6 +206,33 @@ funFacts: [
       "Created a MySQL database setup script for application initialization",
       "Provided demo accounts for testing different user roles",
       "Developed a simple and user-friendly clinic management interface"
+    ]
+  }
+},
+{
+  id: "proj-2",
+  title: "Glass Type Classification with K-Nearest Neighbors",
+  category: "AI & ML",
+  shortDesc:
+    "Supervised machine learning model that identifies the type of glass from its chemical composition, built with scikit-learn and evaluated with a confusion matrix and classification report.",
+  image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80", // replace with a screenshot of your confusion matrix or a chart from the notebook
+  featured: true,
+  tags: ["Python", "scikit-learn", "Pandas", "NumPy", "KNN", "Google Colab"],
+  metrics: "0.94 test accuracy across 178 glass types, with K = 5",
+  demoUrl: "https://colab.research.google.com/drive/1fMURVF1Q8XB7NwqJfFTgEM783pk8b5KE?usp=sharing",
+  githubUrl: "https://github.com/gihanmadurapriya/glass-identification-knn",
+  caseStudy: {
+    problem:
+      "In forensic science, matching glass fragments to their source can be important evidence. Identifying the glass type by hand from chemical measurements is slow and error-prone.",
+    solution:
+      "Built a multi-class KNN classifier that predicts glass type from refractive index and elemental composition (Na, Mg, Al, Si, K, Ca, Ba, Fe). Features were normalized so that no single element dominated the distance calculation, and K was chosen by comparing accuracy across several values.",
+    architecture:
+      "Pandas for data loading and exploration, scaler-based feature normalization, 80/20 train/test split (random_state=42), scikit-learn KNeighborsClassifier, and evaluation with accuracy, confusion matrix, precision, recall and F1-score.",
+    keyResults: [
+      "Achieved 0.94 test accuracy on the held-out test set",
+      "Selected the best K by comparing multiple values rather than guessing",
+      "Used per-class precision, recall and F1-score to find which glass types were hardest to separate",
+      "Classified new, unseen samples by applying the same scaler fitted on the training data"
     ]
   }
 },
