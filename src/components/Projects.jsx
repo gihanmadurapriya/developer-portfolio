@@ -18,7 +18,7 @@ export const Projects = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [activeModalProject, setActiveModalProject] = useState(null);
 
-  const categories = ['All', 'Full-Stack', 'AI & ML', 'Web Applications', 'Cloud & DevOps'];
+  const categories = ['All', 'Full-Stack','QA & Testing', 'AI & ML', 'Web Applications', 'Cloud & DevOps'];
 
   const filteredProjects = useMemo(() => {
     return projects.filter((project) => {

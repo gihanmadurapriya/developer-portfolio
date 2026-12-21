@@ -236,31 +236,7 @@ funFacts: [
     ]
   }
 },
-/*     {
-      id: "proj-2",
-      title: "SynthMind – Collaborative Multi-Agent AI Workflow Suite",
-      category: "AI & ML",
-      shortDesc:
-        "Autonomous multi-agent research workflow engine that decomposes complex queries into concurrent specialized subagents with live streaming thought traces.",
-      image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
-      featured: true,
-      tags: ["Python", "FastAPI", "React", "LangChain", "Vector DB", "WebSockets"],
-      metrics: "10K+ weekly prompts generated with 3.5x faster research cycles",
-      demoUrl: "https://example.com/synthmind",
-      githubUrl: "https://github.com/example/synthmind",
-      caseStudy: {
-        problem:
-          "Single-prompt LLMs struggle with multi-stage reasoning, tool execution, and verifying facts across multiple distinct APIs.",
-        solution:
-          "Created an agentic DAG pipeline where a coordinator agent assigns tasks to researcher, coder, and reviewer subagents with interactive visual traces.",
-        architecture: "React 19 frontend with real-time SSE stream + FastAPI asynchronous backend + ChromaDB vector store.",
-        keyResults: [
-          "Increased factual accuracy by 78% on cross-domain verification tests",
-          "Over 10,000 active research sessions created during private beta",
-          "Sub-100ms response rendering via chunked HTTP streaming"
-        ]
-      }
-    }, */
+
 {
   id: "proj-3",
   title: "ReelNest - Movie Discovery App",
@@ -320,6 +296,57 @@ funFacts: [
     ]
   }
 },
+
+{
+      id: "proj-1",
+      title: "Manual Testing",
+      category: "QA & Testing",
+      shortDesc:
+        "Test planning, test case design and defect reporting to verify that features work as expected.",
+      image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
+      featured: true,
+      tags: ["Test Planning", "Test Cases", "Bug Reporting", "Regression Testing"],
+      metrics: "Functional, exploratory and regression testing",
+      demoUrl: "",
+      githubUrl: "https://github.com/gihanmadurapriya/qa-portfolio/tree/main/manual%20testing",
+      caseStudy: {
+        problem:
+          "Usability problems and unexpected behavior can reach users if features are not checked carefully.",
+        solution:
+          "Wrote and ran test cases, explored the application and reported defects.",
+        architecture: "Test plan + test cases + execution results + bug reports.",
+        keyResults: [
+          "Covered positive, negative and edge-case scenarios",
+          "Documented defects with clear reproduction steps",
+          "Retested fixes and checked for regressions"
+        ]
+      }
+    },
+    {
+      id: "proj-6",
+      title: "Automation Testing",
+      category: "QA & Testing",
+      shortDesc:
+        "Automated UI, API and performance tests using Playwright, Selenium, Postman and JMeter.",
+      image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
+      featured: true,
+      tags: ["Playwright", "Selenium", "Postman", "JMeter"],
+      metrics: "UI, API and performance test coverage",
+      demoUrl: "",
+      githubUrl: "https://github.com/gihanmadurapriya/qa-portfolio/tree/main/automation-testing",
+      caseStudy: {
+        problem:
+          "Repeating checks by hand is slow and makes it easy to miss defects.",
+        solution:
+          "Automated browser flows and API checks, and built load tests for performance.",
+        architecture: "Playwright and Selenium for UI + Postman for APIs + JMeter for load.",
+        keyResults: [
+          "Automated key user journeys",
+          "Validated API responses and error handling",
+          "Measured response time and error rate under load"
+        ]
+      }
+    },
    /*  {
       id: "proj-4",
       title: "HyperPay – Global Multi-Currency Checkout & Merchant Engine",
