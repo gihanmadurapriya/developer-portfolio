@@ -608,7 +608,7 @@ funFacts: [
   faqs: [
     {
       q: "What types of roles or engagements are you looking for?",
-      a: "I am open to full-time Intern or Entry-Level Full-Stack or Frontend Software Engineer roles, high-impact consulting engagements, and technical advisory roles with innovative startups."
+      a: "I am open to full-time Intern or Entry-Level Full-Stack or Frontend Software Engineer roles and QA & Testing roles, high-impact consulting engagements, and technical advisory roles with innovative startups."
     },
     {
       q: "What is your primary tech stack?",
