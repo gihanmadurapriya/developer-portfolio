@@ -137,7 +137,7 @@ funFacts: [
       degree: "Bachelor of Software Engineering Honours",
       location: "Nugegoda, SL",
       period: "2022 – 2026",
-      gpa: " calculate soon / 4.00",
+      gpa: " - / 4.00",
       honors: "Shortlisted as a Top Candidate for First 2 Semesters",
       description:
         "Rigorous coursework covering modern distributed systems, algorithm complexity, software engineering principles, and machine learning foundations.",
